@@ -366,11 +366,11 @@ body {
 /* Celulares */
 @media (max-width: 768px) {
     .header-container {
-        flex-wrap: wrap; /* Faz os itens quebrarem linha se não couberem */
+        flex-wrap: wrap; 
     }
 
     .header-center {
-        order: 3; /* Joga a busca para baixo do logo no mobile */
+        order: 3; 
         width: 100%;
         max-width: 100%;
     }
@@ -402,6 +402,6 @@ body {
     .header-right { gap: 15px; }
 
     .product-grid {
-        grid-template-columns: 1fr; /* 1 produto por linha em telas muito pequenas */
+        grid-template-columns: 1fr; 
     }
 }
